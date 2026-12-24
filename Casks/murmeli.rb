@@ -1,6 +1,6 @@
 cask "murmeli" do
-  version "1.1.0"
-  sha256 "3e7487700f9658d4056343f6bbc1ada75b7663c8b1d4a2e6c35ebcb6c5e744d7"
+  version "1.2.0"
+  sha256 "9dc0c79a98f1eb18d81b20fa5f4af8cf2aeba0b7ee8b7c7d4a1410ebaabf0271"
 
   url "https://github.com/nolvane/murmeli/releases/download/v#{version}/Murmeli-#{version}.dmg"
   name "Murmeli"
